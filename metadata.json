@@ -1,0 +1,5 @@
+{
+  "name": "UniStudy Hub",
+  "description": "A comprehensive study assistant for university students featuring an AI tutor, task tracker, and Pomodoro timer.",
+  "requestFramePermissions": []
+}
